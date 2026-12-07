@@ -1,0 +1,14 @@
+name: Smite
+version: ${version}
+main: dev.smite.SmitePlugin
+api-version: '1.21'
+description: Call down lightning that explodes with 100x TNT power.
+commands:
+  smite:
+    description: Smite a player or the block you're looking at.
+    usage: /smite [player]
+    permission: smite.use
+permissions:
+  smite.use:
+    description: Allows using /smite
+    default: op

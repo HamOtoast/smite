@@ -1,0 +1,9 @@
+# TNT is power 4.0, so 100x TNT = 400.0
+# WARNING: 400 is enormous and can freeze the server for several seconds.
+power: 400.0
+# Max distance for targeting the block you're looking at
+max-distance: 300
+# Set fire to blocks
+fire: true
+# Destroy blocks
+break-blocks: true
