@@ -8,7 +8,14 @@ commands:
     description: Smite a player or the block you're looking at.
     usage: /smite [player]
     permission: smite.use
+  goon:
+    description: Set off a white firework burst from a player in the direction they face.
+    usage: /goon [player]
+    permission: smite.goon
 permissions:
   smite.use:
     description: Allows using /smite
+    default: op
+  smite.goon:
+    description: Allows using /goon
     default: op
